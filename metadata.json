@@ -1,0 +1,7 @@
+{
+  "name": "ZenParticles: 3D Gesture-Controlled Art",
+  "description": "An interactive 3D particle system using Three.js and Gemini's vision capabilities to control particle expansion through hand gestures.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
